@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Про проєкт</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Про нас</h1>
+        <nav>
+            <a href="index.html">Головна</a>
+            <a href="library.html">Каталог</a>
+            <a href="about.html" class="active">Про нас</a>            
+        </nav>
+    </header>
+    <main class="about-page">
+        <section class="about-intro">
+            <h2>Про проєкт</h2>
+            <p>
+                Цей проєкт - невелика онлайн-бібліотека, яка дозволяє переглядати колекцію книг, шукати й фільтрувати їх за жанрами.
+                <br>
+                Мета - показати вміння працювати з HTML, CSS та JavaScript, а також реалізувати адаптивний дизайн для різних пристроїв.
+            </p>
+        </section>
+        <section class="features">
+            <h2>Фунціонал</h2>
+            <ul>
+                <li>Пошук по назві книги</li>
+                <li>Фільтрація за жанрами</li>
+                <li>Адаптивний інтерфейс (desktop / tablet / mobile)</li>
+                <li>Можливість додати закладки (опціонально)</li>
+            </ul>
+        </section>
+        <section class="contact">
+            <h2>Зв'язатися</h2>
+            <p>Залиште повідомлення - відповімо якнайшвидше.</p>
+            <form id="contactForm" class="contact_form" action="#" novalidate>
+                <label>
+                    Ім'я
+                    <input type="text" id="name" name="name" required minlength="2">
+                </label>
+                <label>
+                    Email
+                    <input type="email" id="email" name="email" required>
+                </label>
+                <label>
+                    Повідомлення
+                    <textarea id="message" name="message" required minlength="5"></textarea>
+                </label>
+                <button type="submit" class="btn">Відправити</button>
+                <p id="formMsg" class="forn-msg" aria-live="polite"></p>
+            </form>
+        </section>
+        <section class="links">
+            <a href="library.html" class="btn-outline">Повернутися до каталогу</a>
+        </section>
+    </main>
+    <footer>
+        <p>© 2025 Онлайн-бібліотека. Всі права захищено</p>
+    </footer>
+    <script src="js/about.js"></script>
+</body>
+</html>
